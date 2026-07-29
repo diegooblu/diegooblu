@@ -1,7 +1,7 @@
 # <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0070f3&height=200&section=header&text=diegooblu&fontSize=65&animation=fadeIn&fontColor=ffffff" /> </p>
 
 ### 👤 Sobre mí
-- 🎓 Estudiante de **Ingeniería en Computación e Informática** en la **UCN**.
+- 🎓 Ingeniero en Computación e Informática.
 - 🛡️ Especialista en **Ciberseguridad** y sistemas Full Stack robustos.
 - ⚾ Seleccionado Nacional de **Béisbol**.
 
